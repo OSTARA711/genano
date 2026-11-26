@@ -2190,6 +2190,9 @@ int main(int argc, char **argv)
 		unsigned flags_cmdline[sizeof(flags) / sizeof(flags[0])];
 		memcpy(flags_cmdline, flags, sizeof(flags_cmdline));
 
+                /* Set NO_HELP as default behaviour */
+                SET(NO_HELP);
+
 		/* Clear the string options, to not overwrite the specified ones. */
 #ifndef NANO_TINY
 		backup_dir = NULL;
