@@ -49,7 +49,7 @@ below to document the project's origins and codebase lineage.
 -------------------------------------------------------------------
 
 
-# Origin## GNU nano lineage
+# Origin: GNU nano lineage
 
 GEN is derived from GNU nano 9.2, a terminal text editor whose development began in 1999 as an alternative to the Pico editor.
 
@@ -103,10 +103,8 @@ gen
 
                                  AUTHORS
 
-Below section lists people who have made significant contributions to the
-nano editor, and it was previously located on a single file named AUTHORS,
-in GNU nano. Please see the ChangeLog for specific changes by author.
 --------------------------------------------------------------------------
+Please see the ChangeLog for specific changes by author.
 
 
 Chris Allegretta <chrisa@asty.org>
